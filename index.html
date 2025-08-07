@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfroVisions | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+        
+        body { font-family: 'Poppins', sans-serif; background-color: #f9f5e9; color: #333; }
+        .title-font { font-family: 'Playfair Display', serif; }
+        .afro-pattern { background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2U1YzQ5ZSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3QgZmlsbD0idXJsKCNwYXR0ZXJuKSIgaGVpZ2h0PSIxMDAlIiB3aWR0aD0iMTAwJSIvPjwvc3ZnPg=='); opacity: 0.1; }
+        .hero-gradient { background: linear-gradient(135deg, #e5c49e 0%, #8b5a2b 100%); }
+        .btn-afro { background: linear-gradient(135deg, #8b5a2b 0%, #5c3a21 100%); transition: all 0.3s ease; }
+        .btn-afro:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(139, 90, 43, 0.3); }
+        .work-card:hover .work-overlay { opacity: 1; }
+        .work-overlay { background: rgba(92, 58, 33, 0.85); transition: all 0.3s ease; }
+        .nav-link::after { content: ''; display: block; width: 0; height: 2px; background: #8b5a2b; transition: width 0.3s; }
+        .nav-link:hover::after, .active-link::after { width: 100%; }
+        .active-link { font-weight: 600; color: #8b5a2b; }
+    </style>
+</head>
+<body class="pt-20">
+
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold title-font text-[#5c3a21]">AfroVisions</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8" id="nav-menu">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-[#8b5a2b] active-link">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Services</a>
+                    <a href="portfolio.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Portfolio</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">About</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Contact</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-700 focus:outline-none" id="mobile-menu-button">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient text-white pt-20 pb-20 relative overflow-hidden">
+        <div class="afro-pattern absolute inset-0"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-bold title-font mb-6">Celebrating African <span class="text-[#e5c49e]">Design</span> Excellence</h1>
+                    <p class="text-xl mb-8">We blend traditional African aesthetics with modern design principles to create stunning visual experiences.</p>
+                    <div class="flex space-x-4">
+                        <a href="portfolio.html" class="btn-afro text-white px-8 py-3 rounded-full font-semibold">View Work</a>
+                        <a href="contact.html" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-[#5c3a21] transition">Get Quote</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 bg-[#e5c49e] rounded-full overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=761&q=80" alt="Designer" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-5 -right-5 bg-[#5c3a21] p-4 rounded-full shadow-lg">
+                            <i class="fas fa-palette text-3xl text-[#e5c49e]"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font text-[#5c3a21] mb-4">Our Services</h2>
+                <div class="w-24 h-1 bg-[#e5c49e] mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-[#f9f5e9] p-8 rounded-lg shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#8b5a2b] rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-paint-brush text-2xl text-[#e5c49e]"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-[#5c3a21] mb-3">Graphic Design</h3>
+                    <p class="text-gray-600">From logos to full branding packages, we create visually striking designs that reflect African heritage.</p>
+                </div>
+                
+                <div class="bg-[#f9f5e9] p-8 rounded-lg shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#8b5a2b] rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-laptop-code text-2xl text-[#e5c49e]"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-[#5c3a21] mb-3">Web Design</h3>
+                    <p class="text-gray-600">Responsive websites that showcase African aesthetics with clean code and intuitive user experiences.</p>
+                </div>
+                
+                <div class="bg-[#f9f5e9] p-8 rounded-lg shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-[#8b5a2b] rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-mobile-alt text-2xl text-[#e5c49e]"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-[#5c3a21] mb-3">UI/UX Design</h3>
+                    <p class="text-gray-600">Beautiful interfaces that incorporate African design elements while prioritizing usability.</p>
+                </div>
+            </div>
+             <div class="text-center mt-12">
+                <a href="services.html" class="btn-afro text-white px-8 py-3 rounded-full font-semibold inline-block">See All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-[#f9f5e9]">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font text-[#5c3a21] mb-4">Featured Work</h2>
+                <div class="w-24 h-1 bg-[#8b5a2b] mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Branding Project" class="w-full h-64 object-cover">
+                    <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                        <h3 class="text-2xl font-bold title-font text-white mb-2">Adinkra Branding</h3>
+                    </div>
+                </div>
+                
+                <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1555421689-3f034debb7a6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Web Design Project" class="w-full h-64 object-cover">
+                    <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                        <h3 class="text-2xl font-bold title-font text-white mb-2">Safari Tours Website</h3>
+                    </div>
+                </div>
+                
+                <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1605000797499-2059c35a0c1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Packaging Design" class="w-full h-64 object-cover">
+                     <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                        <h3 class="text-2xl font-bold title-font text-white mb-2">Shea Butter Packaging</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="portfolio.html" class="btn-afro text-white px-8 py-3 rounded-full font-semibold inline-block">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-[#B8860B] text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font mb-4">Client Testimonials</h2>
+                <div class="w-24 h-1 bg-[#e5c49e] mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-[#DAA520] p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Amina Diallo</h4>
+                            <p class="text-[#e5c49e]">CEO, Dakar Designs</p>
+                        </div>
+                    </div>
+                    <p class="italic">"AfroVisions transformed our brand identity with their deep understanding of West African aesthetics combined with contemporary design principles."</p>
+                </div>
+                
+                <div class="bg-[#DAA520] p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Kwame Osei</h4>
+                            <p class="text-[#e5c49e]">Founder, Kente Kings</p>
+                        </div>
+                    </div>
+                    <p class="italic">"The website AfroVisions created for us perfectly captures our brand's essence while providing an exceptional user experience."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#5c3a21] text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 AfroVisions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('nav-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                menu.classList.add('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'p-4', 'shadow-lg', 'space-y-4');
+            } else {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'p-4', 'shadow-lg', 'space-y-4');
+            }
+        });
+    </script>
+</body>
+</html>

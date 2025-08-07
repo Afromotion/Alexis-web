@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfroVisions | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+        
+        body { font-family: 'Poppins', sans-serif; background-color: #f9f5e9; color: #333; }
+        .title-font { font-family: 'Playfair Display', serif; }
+        .work-card:hover .work-overlay { opacity: 1; }
+        .work-overlay { background: rgba(92, 58, 33, 0.85); transition: all 0.3s ease; }
+        .nav-link::after { content: ''; display: block; width: 0; height: 2px; background: #8b5a2b; transition: width 0.3s; }
+        .nav-link:hover::after, .active-link::after { width: 100%; }
+        .active-link { font-weight: 600; color: #8b5a2b; }
+    </style>
+</head>
+<body class="pt-20">
+
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold title-font text-[#5c3a21]">AfroVisions</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8" id="nav-menu">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Services</a>
+                    <a href="portfolio.html" class="nav-link text-gray-700 hover:text-[#8b5a2b] active-link">Portfolio</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">About</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Contact</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-700 focus:outline-none" id="mobile-menu-button">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="py-20 bg-[#f9f5e9]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-3xl md:text-4xl font-bold title-font text-[#5c3a21] mb-4">Our Portfolio</h1>
+                     <p class="text-gray-600 max-w-2xl mx-auto">Explore a selection of our projects that blend cultural richness with modern design.</p>
+                    <div class="w-24 h-1 bg-[#8b5a2b] mx-auto mt-4"></div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Branding Project" class="w-full h-64 object-cover">
+                        <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                            <h3 class="text-2xl font-bold title-font text-white mb-2">Adinkra Branding</h3>
+                            <p class="text-[#e5c49e] mb-4">Complete branding package for a Ghanaian fashion label</p>
+                            <a href="#" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-[#5c3a21] transition">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1555421689-3f034debb7a6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Web Design Project" class="w-full h-64 object-cover">
+                        <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                            <h3 class="text-2xl font-bold title-font text-white mb-2">Safari Tours Website</h3>
+                            <p class="text-[#e5c49e] mb-4">Responsive website for an East African tour company</p>
+                            <a href="#" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-[#5c3a21] transition">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1605000797499-2059c35a0c1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Packaging Design" class="w-full h-64 object-cover">
+                        <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                            <h3 class="text-2xl font-bold title-font text-white mb-2">Shea Butter Packaging</h3>
+                            <p class="text-[#e5c49e] mb-4">Eco-friendly packaging design for natural beauty products</p>
+                            <a href="#" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-[#5c3a21] transition">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1512428559084-b382d5236220?auto=format&fit=crop&q=80&w=1974" alt="UI/UX Project" class="w-full h-64 object-cover">
+                        <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                            <h3 class="text-2xl font-bold title-font text-white mb-2">Music App UI/UX</h3>
+                            <p class="text-[#e5c49e] mb-4">UI/UX design for a streaming app focused on African music</p>
+                            <a href="#" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-[#5c3a21] transition">View Details</a>
+                        </div>
+                    </div>
+                     <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1621999699037-e6b36d6a454d?auto=format&fit=crop&q=80&w=2070" alt="Logo Design" class="w-full h-64 object-cover">
+                        <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                            <h3 class="text-2xl font-bold title-font text-white mb-2">Nile Coffee Co. Logo</h3>
+                            <p class="text-[#e5c49e] mb-4">Logo and branding for an Ethiopian coffee exporter</p>
+                            <a href="#" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-[#5c3a21] transition">View Details</a>
+                        </div>
+                    </div>
+                     <div class="work-card relative rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?auto=format&fit=crop&q=80&w=1974" alt="Blog Design" class="w-full h-64 object-cover">
+                        <div class="work-overlay absolute inset-0 flex items-center justify-center flex-col opacity-0 p-6 text-center">
+                            <h3 class="text-2xl font-bold title-font text-white mb-2">African Art Blog</h3>
+                            <p class="text-[#e5c49e] mb-4">Website design for a Pan-African art and culture blog</p>
+                            <a href="#" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-[#5c3a21] transition">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#5c3a21] text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 AfroVisions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('nav-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                menu.classList.add('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'p-4', 'shadow-lg', 'space-y-4');
+            } else {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'p-4', 'shadow-lg', 'space-y-4');
+            }
+        });
+    </script>
+</body>
+</html>

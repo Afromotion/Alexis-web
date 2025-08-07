@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfroVisions | About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+        
+        body { font-family: 'Poppins', sans-serif; background-color: #f9f5e9; color: #333; }
+        .title-font { font-family: 'Playfair Display', serif; }
+        .nav-link::after { content: ''; display: block; width: 0; height: 2px; background: #8b5a2b; transition: width 0.3s; }
+        .nav-link:hover::after, .active-link::after { width: 100%; }
+        .active-link { font-weight: 600; color: #8b5a2b; }
+    </style>
+</head>
+<body class="pt-20">
+
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold title-font text-[#5c3a21]">AfroVisions</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8" id="nav-menu">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Services</a>
+                    <a href="portfolio.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Portfolio</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-[#8b5a2b] active-link">About</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-[#8b5a2b]">Contact</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-700 focus:outline-none" id="mobile-menu-button">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-16">
+                    <h1 class="text-3xl md:text-4xl font-bold title-font text-[#5c3a21] mb-4">Our Story</h1>
+                    <div class="w-24 h-1 bg-[#8b5a2b] mx-auto"></div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-12 md:mb-0">
+                        <img src="https://images.unsplash.com/photo-1529333164857-423483d1d801?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Our Team" class="rounded-lg shadow-xl w-full">
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <h2 class="text-2xl md:text-3xl font-bold title-font text-[#5c3a21] mb-6">Fusing Heritage with Modern Design</h2>
+                        <p class="text-gray-600 mb-6">Founded in 2015, AfroVisions was born from a passion to showcase the richness of African design to the world. We believe that design should tell stories, preserve heritage, and push boundaries.</p>
+                        <p class="text-gray-600 mb-6">Our team of talented designers and developers come from diverse African backgrounds, bringing unique perspectives to every project we undertake.</p>
+                        <div class="flex items-center space-x-4 mb-6">
+                            <div class="w-12 h-12 bg-[#e5c49e] rounded-full flex items-center justify-center">
+                                <i class="fas fa-medal text-[#5c3a21] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[#5c3a21]">Award Winning</h4>
+                                <p class="text-gray-600">Recognized by African Design Awards 2022</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-[#e5c49e] rounded-full flex items-center justify-center">
+                                <i class="fas fa-globe-africa text-[#5c3a21] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[#5c3a21]">Pan-African</h4>
+                                <p class="text-gray-600">Serving clients across 15 African countries</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-[#5c3a21] text-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold title-font mb-4">What Our Clients Say</h2>
+                    <div class="w-24 h-1 bg-[#e5c49e] mx-auto"></div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-[#8b5a2b] p-8 rounded-lg">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Client" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Amina Diallo</h4>
+                                <p class="text-[#e5c49e]">CEO, Dakar Designs</p>
+                            </div>
+                        </div>
+                        <p class="italic">"AfroVisions transformed our brand identity. Our sales increased by 40% after the rebrand."</p>
+                    </div>
+                    
+                    <div class="bg-[#8b5a2b] p-8 rounded-lg">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Client" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Kwame Osei</h4>
+                                <p class="text-[#e5c49e]">Founder, Kente Kings</p>
+                            </div>
+                        </div>
+                        <p class="italic">"The website perfectly captures our brand's essence. We've seen a 300% increase in online orders."</p>
+                    </div>
+                    
+                    <div class="bg-[#8b5a2b] p-8 rounded-lg">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Client" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Nia Williams</h4>
+                                <p class="text-[#e5c49e]">Marketing Director, Ubuntu Foods</p>
+                            </div>
+                        </div>
+                        <p class="italic">"Working with AfroVisions was a game-changer for our packaging design."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#5c3a21] text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 AfroVisions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('nav-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                menu.classList.add('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'p-4', 'shadow-lg', 'space-y-4');
+            } else {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'p-4', 'shadow-lg', 'space-y-4');
+            }
+        });
+    </script>
+</body>
+</html>
